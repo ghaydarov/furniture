@@ -1,0 +1,19 @@
+---
+application_name: Furniture
+business_name: Furniture LLC
+business_address: 151 pembroke st
+domain: example.com
+support_email: gurban@hey.com
+default_from_email: My App <no-reply@example.com>
+background_job_processor: solid_queue
+email_provider: mailgun
+account_types: both
+apns: false
+fcm: false
+integrations:
+- honeybadger
+omniauth_providers:
+payment_processors:
+multitenancy:
+gems:
+- whenever
